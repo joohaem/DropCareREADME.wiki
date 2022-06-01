@@ -47,7 +47,7 @@ ON / OFF 버튼을 길게 누르면 Top Menu 창으로 이동합니다.
 
 -->	정상적으로 연결되지 않았을 경우, 휴대폰/태블릿에서 해당 DropCare 기기와의 연결을 초기화하고 다시 시도해보십시오. 
 
-## ②	Calibration
+### ②	Calibration
 해당 버튼을 길게 누르면 DropCare의 디스플레이가 Calibration을 시작함을 안내합니다. (Start calibration: Freeze!)
 
 -->	Start Calibration 화면으로 넘어가면 DropCare 기기에 어떤 무게도 걸려 있지 않도록 설치한 뒤, [Z] 버튼을 누릅니다. (Remove any load applied to the load cell. Press Zerokey)
